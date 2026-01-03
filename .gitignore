@@ -5,7 +5,6 @@ __pycache__/
 venv/
 .venv/
 env/
-.env
 build/
 dist/
 *.egg-info/
@@ -20,7 +19,6 @@ frontend/dist/
 *.log
 
 # IDEs
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -28,3 +26,4 @@ frontend/dist/
 # OS
 .DS_Store
 Thumbs.db
+config.bat

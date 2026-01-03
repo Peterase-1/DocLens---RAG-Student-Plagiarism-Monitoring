@@ -3,6 +3,8 @@ import os
 import sys
 import time
 
+import utils.transport
+import utils.session
 def start_backend():
     print("Starting Backend (FastAPI)...")
     backend_dir = os.path.join(os.getcwd(), "backend")
